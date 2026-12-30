@@ -1,0 +1,12 @@
+{
+  "name": "com.ccstudios.cclicenses",
+  "version": "1.0.0",
+  "displayName": "CCLicenses",
+  "description": "License keys, hardware lock and bans for games and tools made with Unity.",
+  "unity": "2021.3",
+  "author": { "name": "CCStudios", "url": "https://github.com/CCObfuscator" },
+  "license": "MIT",
+  "samples": [
+    { "displayName": "License screen", "description": "Asks for the key and shows your game only with a valid license.", "path": "Samples~/LicenseScreen" }
+  ]
+}
